@@ -1,0 +1,39 @@
+{
+	"schemaVersion": 1,
+	"id": "moltenveins",
+	"version": "${version}",
+	"name": "Molten Veins",
+	"description": "Auto-smelts mined ores into ingots and vein mines connected ore blocks while a key is held.",
+	"authors": [
+		"dark979spider"
+	],
+	"contact": {
+		"homepage": "https://modrinth.com/mod/molten-veins",
+		"sources": "https://discord.gg/ZPXPEXdQQ9",
+		"issues": "https://discord.gg/ZPXPEXdQQ9"
+	},
+	"license": "MIT",
+	"icon": "assets/moltenveins/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.moltenveins.MoltenVeins"
+		],
+		"client": [
+			"com.moltenveins.MoltenVeinsClient"
+		]
+	},
+	"mixins": [
+		"moltenveins.mixins.json",
+		{
+			"config": "moltenveins.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.19.5",
+		"minecraft": "~26.3",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}

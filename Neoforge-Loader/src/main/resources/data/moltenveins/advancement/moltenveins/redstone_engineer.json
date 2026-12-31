@@ -1,0 +1,29 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:redstone"
+    },
+    "title": "Redstone Engineer",
+    "description": "Collect 29 blocks of redstone (261 dust)",
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "parent": "moltenveins:moltenveins/root",
+  "criteria": {
+    "get_redstone": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:redstone_block",
+            "count": {
+              "min": 29
+            }
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:lapis_lazuli"
+    },
+    "title": "Lapis Collector",
+    "description": "Collect 15 blocks of lapis lazuli (135 lapis)",
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "parent": "moltenveins:moltenveins/root",
+  "criteria": {
+    "get_lapis": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:lapis_block",
+            "count": {
+              "min": 15
+            }
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,33 @@
+modLoader="javafml"
+loaderVersion="[1,)"
+license="${mod_license}"
+issueTrackerURL="https://discord.gg/ZPXPEXdQQ9"
+
+[[mods]]
+modId="${mod_id}"
+version="${mod_version}"
+displayName="${mod_name}"
+authors="dark979spider"
+displayURL="https://modrinth.com/mod/molten-veins"
+logoFile="assets/moltenveins/icon.png"
+iconFile="assets/moltenveins/icon.png"
+description='''
+Auto-smelts mined ores into ingots and vein mines connected ore blocks while a key is held.
+'''
+
+[[mixins]]
+config="${mod_id}.mixins.json"
+
+[[dependencies.${mod_id}]]
+    modId="neoforge"
+    type="required"
+    versionRange="[${neo_version},)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.${mod_id}]]
+    modId="minecraft"
+    type="required"
+    versionRange="${minecraft_version_range}"
+    ordering="NONE"
+    side="BOTH"
